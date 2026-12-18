@@ -24,8 +24,8 @@ Edit `.env` with your values:
 DATABASE_URL=postgresql://postgres:postgres@localhost:5432/deedify
 
 # Solana
-HELIUS_RPC_URL=https://devnet.helius-rpc.com/?api-key=11d1056e-2fdc-43bc-a985-c649236d3af1
-ANCHOR_PROVIDER_URL=https://devnet.helius-rpc.com/?api-key=11d1056e-2fdc-43bc-a985-c649236d3af1
+HELIUS_RPC_URL=https://devnet.helius-rpc.com/?api-key=YOUR_HELIUS_API_KEY
+ANCHOR_PROVIDER_URL=https://devnet.helius-rpc.com/?api-key=YOUR_HELIUS_API_KEY
 
 # App
 JWT_SECRET=your_jwt_secret_change_me
@@ -42,7 +42,7 @@ cp .env.example .env.local
 Edit `.env.local`:
 ```bash
 NEXT_PUBLIC_API_BASE_URL=http://localhost:4000
-NEXT_PUBLIC_SOLANA_RPC=https://devnet.helius-rpc.com/?api-key=11d1056e-2fdc-43bc-a985-c649236d3af1
+NEXT_PUBLIC_SOLANA_RPC=https://devnet.helius-rpc.com/?api-key=YOUR_HELIUS_API_KEY
 ```
 
 ### 2. Database Setup
